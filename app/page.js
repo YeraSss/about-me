@@ -97,16 +97,6 @@ export default function Home() {
         ))}
       </Section>
 
-      <Section title={t.sections.learn}>
-        <ul className="bullets">
-          {t.learn.map((item) => <li key={item}>{item}</li>)}
-        </ul>
-      </Section>
-
-      <Section title={t.sections.built}>
-        <p>{t.builtText}</p>
-      </Section>
-
       <footer className="footer">
         <a href={`mailto:${links.email}`}>{t.contact} →</a>
       </footer>
